@@ -78,11 +78,11 @@
       "source": "alibaba/open-code-review",
       "sourceType": "github",
       "sourceUrl": "https://github.com/alibaba/open-code-review.git",
+      "commit": "d4f568f71d3a9d5c5ec972791b1509e40cd31ad1",
       "skillPath": "skills/open-code-review/SKILL.md",
-      "skillFolderHash": "f96baca3b18ab0e43869f079ff3d5a992de461a6",
+      "skillFolderHash": "e62149fb469623168ef7a65c1cc97376a07b8e0b",
       "installedAt": "2026-07-31T01:48:13.092Z",
-      "updatedAt": "2026-11-23T01:00:01.068Z",
-      "commit": "e74f2c6bd4422bd1e12d257d1725bcce1d6b9ddd"
+      "updatedAt": "2026-11-26T01:57:50.882Z"
     },
     "hunk-review": {
       "source": "tp6gw94/skills",
@@ -787,11 +787,11 @@
       "source": "tp6gw94/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tp6gw94/skills.git",
-      "commit": "e642ed678686087168df15de24bd8b43bd1c748c",
+      "commit": "6845fe38160b9b32e5ed213f25432eccf93de98a",
       "skillPath": "decision-audit/SKILL.md",
-      "skillFolderHash": "92b1d414be1e1ac0ca2156528b876490009e9628",
+      "skillFolderHash": "dfadf29ba3953e61b126b35c18973cfe37ae9487",
       "installedAt": "2026-11-17T09:32:28.538Z",
-      "updatedAt": "2026-11-17T09:32:28.538Z"
+      "updatedAt": "2026-11-25T07:15:23.573Z"
     },
     "use-ocr": {
       "source": "tp6gw94/skills",

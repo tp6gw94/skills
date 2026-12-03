@@ -49,7 +49,7 @@ Wait for completed results and check the cited evidence before relying on it. Th
 
 ## Testing policy
 
-Before designing, writing, revising, or reviewing tests, the parent and each responsible delegate must read `~/.agents/write-testing/SKILL.md` in full and apply it. This applies at both tiers, including tests introduced during implementation, simplification, or review repairs. That skill is the source of truth for test quality. The parent accepts new or revised tests against its completion criteria, not passing status alone. This policy neither requires new tests for every change nor changes existing TDD applicability.
+Designing, writing, revising, or reviewing tests automatically triggers `/skill:write-testing`. Before starting that work, the parent and each responsible delegate must read its authoritative source at `~/.agents/write-testing/SKILL.md` in full and follow its steps. This applies at both tiers, including tests introduced during implementation, simplification, or review repairs. That skill is the source of truth for test quality. The parent accepts new or revised tests against its completion criteria, not passing status alone. This policy neither requires new tests for every change nor changes existing TDD applicability.
 
 ## Runtime operations and verification
 

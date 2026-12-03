@@ -709,14 +709,14 @@
       "updatedAt": "2026-11-24T07:55:15.342Z"
     },
     "todd-mode": {
-      "commit": "d52575c60f225467af4c8083f7a594efa7032be8",
+      "commit": "85370c5391cec00ba3e3fbd32613824e1724f85d",
       "installedAt": "2026-09-30T13:25:12.157Z",
-      "skillFolderHash": "4932751e83238d400d294f5484666208753c1a52",
+      "skillFolderHash": "db5a07c0f9a339ce4f8b85baeefe8902b52d963c",
       "skillPath": "todd-mode/SKILL.md",
       "source": "tp6gw94/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tp6gw94/skills.git",
-      "updatedAt": "2026-11-23T01:00:01.159Z"
+      "updatedAt": "2026-12-03T02:13:50.209Z"
     },
     "typescript-best-practices": {
       "commit": "9dd340887a043aa1da07a0d5c4e6918bbb3a02a0",

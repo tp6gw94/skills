@@ -1,12 +1,12 @@
 ---
 name: decision-audit
-description: See what the agent chose without you specifying or approving it.
+description: Review the choices the agent made on your behalf in an interactive HTML report.
 disable-model-invocation: true
 ---
 
 # Decision audit
 
-Audit the choices the agent made on the user's behalf. This is read-only; apply changes only if the user separately asks.
+Audit the choices the agent made on the user's behalf. Write the report without modifying the audited target; apply changes only if the user separately asks.
 
 ## 1. Compare the request with the result
 
@@ -21,16 +21,16 @@ Completion: each candidate names a concrete setting or policy and points to the 
 - **Requested, approved, or required:** Exclude choices specified or accepted by the user, or fixed by an applicable rule. Disclosure, delegation, and silence do not establish approval of a specific value.
 - **Agent-selected:** Include choices the agent introduced, overrode, or explicitly decided to retain when alternatives were available. Include an explicit pin even if it matches an inherited default: the new pin prevents future default changes from taking effect.
 - **Inherited:** Leave existing settings and untouched dependency defaults out of the findings. If an inherited value explains the effect of a new agent choice, cite the source and label it as inherited. An omitted parameter alone does not establish a default.
-- **Unverified:** If a concrete candidate matters but its value or authorship cannot be established, put it in a separate section with the missing evidence. Do not present it as an agent choice.
+- **Unverified:** Track material candidates whose value or authorship cannot be established separately, with the missing evidence. Do not present them as agent choices.
 
 Completion: every candidate has been classified, and duplicate effects of a single choice are merged.
 
-## 3. Show the findings together
+## 3. Deliver an interactive HTML report
 
-In the user's language, name the audited scope in one line. Then list the findings in the same reply, ordered by concrete impact. For each finding, state the choice and exact value or policy, cite where the agent introduced or selected it, and explain its practical effect. Group choices that share the same evidence and effect in one bullet, but name each choice explicitly. Distinguish configured behavior from observed runtime behavior. Include a rationale only if it was recorded.
+Finish attribution before rendering so every finding is available without another chat turn. Put the user's focus first, then order topics and findings by impact. Write the report data in the user's language using [the report format](REPORT.md), then run the bundled renderer from the skill directory. Use the requested output location, or a fresh temporary directory outside the audited target.
 
-Example: **Request timeout · 30 seconds** (`client.ts:42`) — The agent added this limit; the request did not specify one. A call that has not completed by then is aborted.
+The HTML opens to the scope and topic counts. Select a topic to see one finding at a time, use Previous and Next within that topic, or return to the index. Unverified candidates stay separate. Navigation does not approve a decision or modify the audited target.
 
-If no choices are established, say so for the inspected scope without recapping excluded choices. After the findings, note only gaps that could change the attribution or practical effect of a concrete candidate. An unchecked detail is not itself a candidate. Use one-at-a-time review only if the user asks for it; otherwise end with the findings, not a question or a recommendation for every item.
+Link to the generated HTML in chat without repeating the findings. Use a different format only if the user explicitly requests one.
 
-Completion: the user can see all confirmed choices and any material evidence gaps without answering a follow-up question.
+Completion: the linked file opens offline, and every attributed choice and material evidence gap is reachable from its index.

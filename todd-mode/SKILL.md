@@ -47,6 +47,10 @@ Give each child a bounded, read-only question, a concise actionable summary of t
 
 Wait for completed results and check the cited evidence before relying on it. The parent synthesizes findings, separates observations from inference, and brings the evidence into requirements alignment or the answer. Information gathering is complete when each decision-relevant gap has supporting evidence or an explicit blocker.
 
+## README updates
+
+Before updating a README, the parent and each delegate editing it must read `~/.agents/skills/technical-writing/SKILL.md` in full and apply it. Include its resolved absolute path in each README-editing handoff, since delegates do not inherit loaded skills.
+
 ## Testing policy
 
 Designing, writing, revising, or reviewing tests automatically triggers `/skill:write-testing`. Before starting that work, the parent and each responsible delegate must read its authoritative source at `~/.agents/write-testing/SKILL.md` in full and follow its steps. This applies at both tiers, including tests introduced during implementation, simplification, or review repairs. That skill is the source of truth for test quality. The parent accepts new or revised tests against its completion criteria, not passing status alone. This policy neither requires new tests for every change nor changes existing TDD applicability.

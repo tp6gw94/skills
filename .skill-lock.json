@@ -158,13 +158,14 @@
       "updatedAt": "2026-10-29T07:44:31.027Z"
     },
     "ego-browser": {
+      "commit": "1d6c2e61c99f445f97c5ab1e91b47ee86f207ff9",
       "installedAt": "2026-08-06T07:53:35.300Z",
-      "skillFolderHash": "7c886b39720f07b1d6a6f5834aee41356a316e5d",
+      "skillFolderHash": "99d694c83d36f0768d5c1a727ded583f63f79d80",
       "skillPath": "skills/ego-browser/SKILL.md",
       "source": "citrolabs/ego-lite",
       "sourceType": "github",
       "sourceUrl": "https://github.com/citrolabs/ego-lite.git",
-      "updatedAt": "2026-11-17T09:31:41.634Z"
+      "updatedAt": "2026-12-07T00:47:26.325Z"
     },
     "explain-diff-html": {
       "installedAt": "2026-08-17T01:38:27.735Z",
@@ -312,22 +313,24 @@
       "updatedAt": "2026-12-03T02:10:55.349Z"
     },
     "poteto-help": {
+      "commit": "c3fd8951cf011a176f0885005688110bc66e4f8d",
       "installedAt": "2026-10-13T07:10:57.608Z",
-      "skillFolderHash": "e4278a3bad8304b7eb1502af7cb264f24363240b",
+      "skillFolderHash": "f547e992f39401b6300d79ad5e807fbd6f86aad6",
       "skillPath": "skills/poteto-help/SKILL.md",
       "source": "backnotprop/pstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "updatedAt": "2026-12-03T02:10:57.797Z"
+      "updatedAt": "2026-12-07T00:47:23.488Z"
     },
     "poteto-mode": {
+      "commit": "c3fd8951cf011a176f0885005688110bc66e4f8d",
       "installedAt": "2026-10-13T07:09:09.897Z",
-      "skillFolderHash": "e349f23c1d6d3f12a798084912e55e79d9bd5710",
+      "skillFolderHash": "8c1f2b970f070d8d5d82ded9e95f932f1c086e23",
       "skillPath": "skills/poteto-mode/SKILL.md",
       "source": "backnotprop/pstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "updatedAt": "2026-11-24T07:55:16.480Z"
+      "updatedAt": "2026-12-07T00:47:25.059Z"
     },
     "principle-attack-the-premise": {
       "installedAt": "2026-09-29T12:32:52.196Z",
@@ -753,13 +756,14 @@
       "updatedAt": "2026-11-24T07:55:15.614Z"
     },
     "write-testing": {
+      "commit": "8ea8349ecfcd27290a3cb5f81a5e3f13fd8a80a0",
       "installedAt": "2026-08-27T01:03:26.389Z",
-      "skillFolderHash": "c2573482961ec0efffdd96d43c949f84a9475698",
+      "skillFolderHash": "1099df0ea9d35d43639ea870ace77f2194e00625",
       "skillPath": "write-testing/SKILL.md",
       "source": "tp6gw94/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tp6gw94/skills.git",
-      "updatedAt": "2026-12-03T02:10:55.404Z"
+      "updatedAt": "2026-12-07T00:47:25.110Z"
     },
     "writing-for-agents": {
       "installedAt": "2026-08-18T06:54:48.647Z",

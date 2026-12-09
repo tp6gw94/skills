@@ -2,6 +2,22 @@
   "dismissed": {
     "findSkillsPrompt": true
   },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed"
+  ],
   "skills": {
     "architect": {
       "installedAt": "2026-09-29T12:32:52.185Z",
@@ -196,22 +212,24 @@
       "updatedAt": "2026-12-04T02:59:05.963Z"
     },
     "grilling": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-11-24T05:55:42.341Z",
-      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-24T05:55:42.341Z"
+      "updatedAt": "2026-12-07T01:44:21.169Z"
     },
     "handoff": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-07-07T07:31:22.661Z",
-      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "skillFolderHash": "44fecd2acde867438e5373f50921487af6313a83",
       "skillPath": "skills/productivity/handoff/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-08T14:24:20.144Z"
+      "updatedAt": "2026-12-07T01:44:21.313Z"
     },
     "how": {
       "installedAt": "2026-09-29T12:32:52.194Z",
@@ -323,14 +341,14 @@
       "updatedAt": "2026-12-07T00:47:23.488Z"
     },
     "poteto-mode": {
-      "commit": "c3fd8951cf011a176f0885005688110bc66e4f8d",
+      "commit": "bbbb41f4b3545c444bbe0ffb6d67b2129af06c76",
       "installedAt": "2026-10-13T07:09:09.897Z",
-      "skillFolderHash": "8c1f2b970f070d8d5d82ded9e95f932f1c086e23",
+      "skillFolderHash": "99ee86294bac621b5d256acdecf14edaeffce20b",
       "skillPath": "skills/poteto-mode/SKILL.md",
       "source": "backnotprop/pstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "updatedAt": "2026-12-07T00:47:25.059Z"
+      "updatedAt": "2026-12-07T01:44:18.264Z"
     },
     "principle-attack-the-premise": {
       "installedAt": "2026-09-29T12:32:52.196Z",
@@ -648,13 +666,14 @@
       "updatedAt": "2026-11-24T07:55:15.342Z"
     },
     "todd-mode": {
+      "commit": "3b64e8ae9c7f7b086b44a061dc7c10a00d89700c",
       "installedAt": "2026-09-30T13:25:12.157Z",
-      "skillFolderHash": "db5a07c0f9a339ce4f8b85baeefe8902b52d963c",
+      "skillFolderHash": "ff16bee317d2578c239fe487a25f392e722c2f84",
       "skillPath": "todd-mode/SKILL.md",
       "source": "tp6gw94/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tp6gw94/skills.git",
-      "updatedAt": "2026-12-03T02:13:50.209Z"
+      "updatedAt": "2026-12-07T01:44:19.449Z"
     },
     "typescript-best-practices": {
       "installedAt": "2026-09-29T12:32:52.207Z",

@@ -1,6 +1,6 @@
 ---
 name: decision-audit
-description: Review the choices the agent made on your behalf in an interactive HTML report.
+description: Review the choices the agent made on your behalf in a two-pane terminal report.
 disable-model-invocation: true
 ---
 
@@ -25,12 +25,10 @@ Completion: each candidate names a concrete setting or policy and points to the 
 
 Completion: every candidate has been classified, and duplicate effects of a single choice are merged.
 
-## 3. Deliver an interactive HTML report
+## 3. Deliver the report
 
-Finish attribution before rendering so every finding is available without another chat turn. Put the user's focus first, then order topics and findings by impact. Write the report data in the user's language using [the report format](REPORT.md), then run the bundled renderer from the skill directory. Use the requested output location, or a fresh temporary directory outside the audited target.
+Finish attribution before writing the report so every finding is available without another chat turn. Put the user's focus first, then order topics and findings by impact. Write the JSON in the user's language using [the report format and writing rules](REPORT.md). Read each finding on its own. Revise it until the reader can tell when the choice applies, what changes, and, for a handoff, who takes over or what remains unknown. Use the requested output location, or a fresh temporary directory outside the audited target.
 
-The HTML opens to the scope and topic counts. Select a topic to see one finding at a time, use Previous and Next within that topic, or return to the index. Unverified candidates stay separate. Navigation does not approve a decision or modify the audited target.
+Default to the two-pane terminal view. After writing the JSON, [open it in a new Herdr tab](REPORT.md#open-in-herdr) yourself. Tell the user where it opened and that `j` and `k` switch findings. If Herdr cannot open it, report the blocker and link the JSON rather than handing the user a launch command. If the user requests HTML or cannot use an interactive terminal, [render HTML](REPORT.md#render-html) and link to it. Do not repeat the findings in chat.
 
-Link to the generated HTML in chat without repeating the findings. Use a different format only if the user explicitly requests one.
-
-Completion: the linked file opens offline, and every attributed choice and material evidence gap is reachable from its index.
+Completion: the report is open in the new tab or the user has the requested export or a specific blocker.

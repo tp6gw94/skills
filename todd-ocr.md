@@ -1,1 +1,1 @@
-reviewers: openai-responses/gpt-6.2-sol
+reviewers: chatgpt/gpt-6.2-sol

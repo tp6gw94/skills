@@ -155,14 +155,14 @@
       "updatedAt": "2026-11-24T07:55:12.161Z"
     },
     "decision-audit": {
-      "commit": "acf53c8b33de3d41ffe74df58cf34741eed9ac06",
+      "commit": "125fd4d3a05debc938adc32858c2357281e5fe21",
       "installedAt": "2026-11-17T09:32:28.538Z",
-      "skillFolderHash": "d487f7cd28751e844e62e6cea26415c46ce10d09",
+      "skillFolderHash": "d87cbeb8933fe9b1793d73125287ecf2083d4c04",
       "skillPath": "decision-audit/SKILL.md",
       "source": "tp6gw94/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tp6gw94/skills.git",
-      "updatedAt": "2026-12-04T02:32:55.026Z"
+      "updatedAt": "2026-12-09T08:57:37.403Z"
     },
     "draw-explainer": {
       "installedAt": "2026-10-04T12:47:37.194Z",
@@ -174,14 +174,14 @@
       "updatedAt": "2026-10-29T07:44:31.027Z"
     },
     "ego-browser": {
-      "commit": "1d6c2e61c99f445f97c5ab1e91b47ee86f207ff9",
+      "commit": "aa6659cf86bb3e0e16625baa1d5785bbad0e38f5",
       "installedAt": "2026-08-06T07:53:35.300Z",
-      "skillFolderHash": "99d694c83d36f0768d5c1a727ded583f63f79d80",
+      "skillFolderHash": "cb90c1900b94fcd0b7d76d87714707699d4d9663",
       "skillPath": "skills/ego-browser/SKILL.md",
       "source": "citrolabs/ego-lite",
       "sourceType": "github",
       "sourceUrl": "https://github.com/citrolabs/ego-lite.git",
-      "updatedAt": "2026-12-07T00:47:26.325Z"
+      "updatedAt": "2026-12-10T01:28:45.783Z"
     },
     "explain-diff-html": {
       "installedAt": "2026-08-17T01:38:27.735Z",
